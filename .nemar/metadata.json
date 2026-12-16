@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Intracranial entrainment reveals statistical learning across levels of abstraction (Sherman et al., 2023): raw iEEG from 8 neurosurgical patients",
-  "description": "Raw intracranial EEG (iEEG) recorded from 8 neurosurgical patients with electrodes implanted for seizure monitoring while they viewed rapid streams of scene photographs. The streams contained statistical regularities at the category or exemplar level, or were random. Neural entrainment (phase coherence) at the image frequency (2 Hz) and pair frequency (1 Hz) was used to track online statistical learning across levels of abstraction. Data are converted to iEEG-BIDS without signal modification.",
-  "methods_description": "iEEG was recorded with a Natus NeuroWorks system at 4096 Hz in patients at Yale New Haven Hospital. Participants passively viewed streams of outdoor scene images (250 ms image, 250 ms ISI) in category-level structured, exemplar-level structured, and random conditions. Triggers were inserted into an open EEG channel via a custom DAQ. Electrodes were localized using post-operative CT and MRI and registered to MNI space.",
+  "description": "Raw intracranial EEG (iEEG) recorded from 8 neurosurgical patients implanted with electrodes for seizure monitoring while they viewed rapid streams of scene photographs. Sequences contained statistical structure at the category or exemplar level, or were random. Neural entrainment (phase coherence) at the image frequency (2 Hz) and pair frequency (1 Hz) was used to track online statistical learning across levels of abstraction.",
+  "methods_description": "iEEG was recorded with a Natus NeuroWorks system at 4096 Hz while patients passively viewed scene images (250 ms each, 500 ms SOA) in category-level structured, exemplar-level structured, and random runs of 240 trials. Triggers were inserted into an open EEG channel via a custom DAQ. Electrodes were localized with post-operative CT and MRI and registered to MNI space. EDF files are unmodified copies of the source data.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -46,9 +46,6 @@
       "term": "frequency tagging"
     },
     {
-      "term": "concept formation"
-    },
-    {
       "term": "visual cortex"
     }
   ],
@@ -66,7 +63,7 @@
     {
       "identifier": "10.1101/2023.01.11.523605",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000373",
@@ -105,6 +102,7 @@
   "formats": [
     ".csv",
     ".edf",
+    ".html",
     ".json",
     ".log",
     ".md",
@@ -112,5 +110,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "ee9dbc13818a7a38813507d449f1790250a88945173798c9e577fc4d58c0be49"
+  "source_hash": "fccdbb46da3e07c18043bd53021c578e4610b8775a12db6d359f7dbe1a986742"
 }
