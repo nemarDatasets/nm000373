@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Intracranial entrainment reveals statistical learning across levels of abstraction (Sherman et al., 2023): raw iEEG from 8 neurosurgical patients",
-  "description": "Raw intracranial EEG (iEEG) recorded from 8 neurosurgical patients implanted with electrodes for seizure monitoring while they viewed rapid streams of scene photographs. Sequences contained statistical structure at the category or exemplar level, or were random. Neural entrainment (phase coherence) at the image frequency (2 Hz) and pair frequency (1 Hz) was used to track online statistical learning across levels of abstraction.",
-  "methods_description": "iEEG was recorded with a Natus NeuroWorks system at 4096 Hz while patients passively viewed scene images (250 ms each, 500 ms SOA) in category-level structured, exemplar-level structured, and random runs of 240 trials. Triggers were inserted into an open EEG channel via a custom DAQ. Electrodes were localized with post-operative CT and MRI and registered to MNI space. EDF files are unmodified copies of the source data.",
+  "description": "Raw intracranial EEG (iEEG) recorded from 8 neurosurgical patients implanted with electrodes for seizure monitoring while they viewed rapid streams of scene photographs. The streams contained statistical structure at the category or exemplar level, or were random. Neural entrainment (phase coherence) at the image frequency (2 Hz) and pair frequency (1 Hz) was used to track online statistical learning across levels of abstraction. The data are converted to iEEG-BIDS from the original Dryad release.",
+  "methods_description": "iEEG was recorded with a Natus NeuroWorks system at 4096 Hz from patients at Yale New Haven Hospital. Participants passively viewed streams of outdoor scene images (250 ms image, 250 ms ISI) in category-level structured, exemplar-level structured, and random conditions. Triggers were sent through a custom DAQ into an open EEG channel. Electrodes were localized using post-operative CT and MRI and registered to MNI space.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -85,7 +85,7 @@
     },
     {
       "funder_name": "U.S. National Science Foundation",
-      "award_title": "Graduate Research Fellowship to B. E. Sherman"
+      "award_title": "Graduate Research Fellowship"
     },
     {
       "funder_name": "Canadian Institute for Advanced Research"
@@ -107,8 +107,7 @@
     ".log",
     ".md",
     ".py",
-    ".tsv",
-    ".yml"
+    ".tsv"
   ],
-  "source_hash": "fccdbb46da3e07c18043bd53021c578e4610b8775a12db6d359f7dbe1a986742"
+  "source_hash": "ceee3b823fa0b30112b13fbf51f6ab2ee63c11f899f8e5f53a3c547ef9bdbb5a"
 }
